@@ -1,0 +1,4 @@
+cd "C:\Users\TOP\OneDrive\Desktop\restaurant chatbot"
+git branch
+git remote -v
+git push -u origin main
